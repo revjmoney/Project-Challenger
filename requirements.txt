@@ -23,7 +23,7 @@ xgboost>=3.4.1
 joblib>=1.6.0
 psutil>=7.2.2
 rich>=15.0.0
-requests>=2.31
+requests>=2.34.2
 textual>=0.47
 # Web GUI (optional — only needed for web_app.py)
 fastapi>=0.165.0
