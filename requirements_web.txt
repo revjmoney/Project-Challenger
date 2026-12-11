@@ -6,4 +6,4 @@
 #   pip install -r requirements.txt -r requirements_web.txt
 
 fastapi>=0.165.1
-uvicorn>=0.27
+uvicorn>=0.56.0
