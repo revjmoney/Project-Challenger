@@ -27,7 +27,7 @@ requests>=2.34.2
 textual>=0.47
 # Web GUI (optional — only needed for web_app.py)
 fastapi>=0.165.1
-uvicorn>=0.27
+uvicorn>=0.56.0
 
 # ── Optional model libraries ──────────────────────────────────────────────────
 # Uncomment (or pip install) the libraries for models you want to enable.
