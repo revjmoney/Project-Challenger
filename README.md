@@ -1048,7 +1048,6 @@ the next version.
 | 🌐 Website | [revjmoney.com](https://revjmoney.com) |
 | ✉ Email | [therealrevjmoney@gmail.com](mailto:therealrevjmoney@gmail.com) |
 | ☕ Buy Me a Coffee | [buymeacoffee.com/revjmoney](https://buymeacoffee.com/revjmoney) |
-| 💸 Cash App | [$jms843](https://cash.app/$jms843) |
 
 No pressure. But if you've ever wished someone would just build the thing — and then
 give it away — this is that. Pay it forward if you can.
